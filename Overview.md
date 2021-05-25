@@ -1,5 +1,3 @@
-Welcome to the textMining wiki!
-
 ## Text Mining?
 
 ## Latent Dirichlet Allocation (LDA) 
